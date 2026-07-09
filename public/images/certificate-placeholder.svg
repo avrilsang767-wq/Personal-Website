@@ -1,0 +1,13 @@
+<svg width="1200" height="750" viewBox="0 0 1200 750" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="750" fill="#F7F8FA"/>
+  <rect x="70" y="70" width="1060" height="610" fill="#FFFFFF" stroke="#0B1B3D" stroke-width="5"/>
+  <rect x="105" y="105" width="990" height="540" fill="#FFFFFF" stroke="#B9975B" stroke-width="2"/>
+  <path d="M200 235H1000" stroke="#E8ECF3" stroke-width="2"/>
+  <path d="M260 390H940" stroke="#E8ECF3" stroke-width="2"/>
+  <path d="M330 460H870" stroke="#E8ECF3" stroke-width="2"/>
+  <circle cx="600" cy="555" r="56" fill="#B9975B" opacity="0.16" stroke="#B9975B" stroke-width="3"/>
+  <text x="600" y="192" text-anchor="middle" fill="#0B1B3D" font-family="Georgia, serif" font-size="54" font-weight="700">Certificate Preview</text>
+  <text x="600" y="320" text-anchor="middle" fill="#30343B" font-family="Arial, sans-serif" font-size="28" font-weight="700">教师资格证 / 专业证书图片占位</text>
+  <text x="600" y="515" text-anchor="middle" fill="#536179" font-family="Arial, sans-serif" font-size="22">上传真实证书前，请先对敏感信息进行打码处理</text>
+  <text x="600" y="565" text-anchor="middle" fill="#B9975B" font-family="Arial, sans-serif" font-size="18" font-weight="700">PRIVACY MASKING RESERVED</text>
+</svg>
